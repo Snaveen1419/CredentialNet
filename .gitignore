@@ -1,0 +1,60 @@
+# Secrets and environment files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Certificates, private keys and Fabric generated material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+**/crypto-config/
+**/organizations/
+**/wallet/
+**/msp/
+**/keystore/
+
+# Virtual environments and dependencies
+venv/
+.venv/
+**/node_modules/
+
+# Build outputs
+frontend/dist/
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Backups and temporary files
+*.backup*
+*.before_*
+*.bak
+*.old
+*.tmp
+
+# Fabric Samples and runtime
+fabric-samples/
+
+# Test certificate files
+tampered_certificate.txt
+test_certificate_*.txt
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
